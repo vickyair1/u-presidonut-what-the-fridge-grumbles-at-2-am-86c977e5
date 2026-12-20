@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the one-line fridge complaint to /output/entry.txt."""
+"""Write the fridge's single-line 2 AM complaint to /output/entry.txt.
+
+The entry text itself is fixed; this script only ensures the output
+directory exists and writes that exact line with no trailing newline.
+"""
 
 import os
 
